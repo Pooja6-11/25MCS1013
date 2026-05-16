@@ -1,0 +1,7 @@
+[2026-05-16 16:06:46] INFO: Vehicle Maintenance Scheduler started
+[2026-05-16 16:06:46] ERROR: Fatal error: Request failed with status code 401
+[2026-05-16 16:58:22] INFO: Vehicle Maintenance Scheduler started
+[2026-05-16 16:58:22] INFO: Processing depot ID: 1
+[2026-05-16 16:58:22] INFO: Processing depot ID: 2
+[2026-05-16 16:58:22] INFO: Processing depot ID: 3
+[2026-05-16 16:58:22] INFO: Processing depot ID: 4
